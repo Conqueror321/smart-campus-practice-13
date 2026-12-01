@@ -82,3 +82,21 @@ describe('R2 / AC6: form submission and feedback', () => {
     expect(host.querySelector('ul')!.textContent).toBe(before);
   });
 });
+
+describe('121-minute duration boundary', () => {
+  it('accepts 120 minutes, then rejects 121 with actionable guidance and unchanged bookings', () => {
+    const bookingsBefore = host.querySelector('ul')!.textContent;
+
+    changeTime(0, '2026-10-27T12:00');
+    changeTime(1, '2026-10-27T14:00');
+    clickCheck();
+    expect(status()?.querySelector('p')?.textContent).toBe('Available');
+
+    changeTime(1, '2026-10-27T14:01');
+    clickCheck();
+    expect(status()?.querySelector('p')?.textContent).toBe('Unavailable');
+    expect(status()?.querySelectorAll('p')[1]?.textContent)
+      .toBe('Bookings can be at most 120 minutes. Choose a shorter time slot.');
+    expect(host.querySelector('ul')!.textContent).toBe(bookingsBefore);
+  });
+});
