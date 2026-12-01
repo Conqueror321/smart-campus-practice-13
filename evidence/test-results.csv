@@ -1,0 +1,10 @@
+Scenario,Expected feature output,Baseline browser output,Feature browser output,Feature result
+equal-duration,Unavailable | End time must be after the start time.,Unavailable | End time must be after the start time.,Unavailable | End time must be after the start time.,PASS
+max-120,Available | Library Study Room A is free from 12:00 PM to 02:00 PM.,Available | Library Study Room A is free from 12:00 PM to 02:00 PM.,Available | Library Study Room A is free from 12:00 PM to 02:00 PM.,PASS
+over-121,Unavailable | Bookings can be at most 120 minutes. Choose a shorter time slot.,Unavailable | Bookings can be at most 2 hours long.,Unavailable | Bookings can be at most 120 minutes. Choose a shorter time slot.,PASS
+overlap,Unavailable | That time overlaps an existing booking.,Unavailable | That time overlaps an existing booking.,Unavailable | That time overlaps an existing booking.,PASS
+blocked,Unavailable | This room is currently blocked and cannot be booked.,Unavailable | This room is currently blocked and cannot be booked.,Unavailable | This room is currently blocked and cannot be booked.,PASS
+adjacent-before,Available | Library Study Room A is free from 10:30 AM to 11:00 AM.,Available | Library Study Room A is free from 10:30 AM to 11:00 AM.,Available | Library Study Room A is free from 10:30 AM to 11:00 AM.,PASS
+adjacent-after,Available | Library Study Room A is free from 11:30 AM to 12:00 PM.,Available | Library Study Room A is free from 11:30 AM to 12:00 PM.,Available | Library Study Room A is free from 11:30 AM to 12:00 PM.,PASS
+starts-in-past,Unavailable | That time is already in the past.,Unavailable | That time is already in the past.,Unavailable | That time is already in the past.,PASS
+booking-list,Unchanged,Unchanged,Unchanged,PASS

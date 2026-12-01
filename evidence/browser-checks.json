@@ -1,0 +1,79 @@
+{
+  "baseline": {
+    "equal-duration": [
+      "Unavailable",
+      "End time must be after the start time."
+    ],
+    "max-120": [
+      "Available",
+      "Library Study Room A is free from 12:00 PM to 02:00 PM."
+    ],
+    "over-121": [
+      "Unavailable",
+      "Bookings can be at most 2 hours long."
+    ],
+    "overlap": [
+      "Unavailable",
+      "That time overlaps an existing booking."
+    ],
+    "blocked": [
+      "Unavailable",
+      "This room is currently blocked and cannot be booked."
+    ],
+    "adjacent-before": [
+      "Available",
+      "Library Study Room A is free from 10:30 AM to 11:00 AM."
+    ],
+    "adjacent-after": [
+      "Available",
+      "Library Study Room A is free from 11:30 AM to 12:00 PM."
+    ],
+    "starts-in-past": [
+      "Unavailable",
+      "That time is already in the past."
+    ]
+  },
+  "feature": {
+    "equal-duration": [
+      "Unavailable",
+      "End time must be after the start time."
+    ],
+    "max-120": [
+      "Available",
+      "Library Study Room A is free from 12:00 PM to 02:00 PM."
+    ],
+    "over-121": [
+      "Unavailable",
+      "Bookings can be at most 120 minutes. Choose a shorter time slot."
+    ],
+    "overlap": [
+      "Unavailable",
+      "That time overlaps an existing booking."
+    ],
+    "blocked": [
+      "Unavailable",
+      "This room is currently blocked and cannot be booked."
+    ],
+    "adjacent-before": [
+      "Available",
+      "Library Study Room A is free from 10:30 AM to 11:00 AM."
+    ],
+    "adjacent-after": [
+      "Available",
+      "Library Study Room A is free from 11:30 AM to 12:00 PM."
+    ],
+    "starts-in-past": [
+      "Unavailable",
+      "That time is already in the past."
+    ]
+  },
+  "mobile": {
+    "texts": [
+      "Unavailable",
+      "Bookings can be at most 120 minutes. Choose a shorter time slot."
+    ],
+    "bookingList": "Prof. Lane09:00 AM \u2013 10:00 AMStudy Group 411:00 AM \u2013 11:30 AMDebate Club02:00 PM \u2013 03:00 PM",
+    "viewportFits": true
+  },
+  "unchanged_bookings_each_check": true
+}

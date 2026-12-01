@@ -1,0 +1,35 @@
+
+> vite-react-typescript-starter@0.0.0 test
+> vitest run src/App.test.tsx -t 121-minute duration boundary
+
+
+ RUN  v5.0.5 project
+
+ ❯ src/App.test.tsx (12 tests | 1 failed | 11 skipped) 39ms
+   ❯ 121-minute duration boundary (1)
+     × accepts 120 minutes, then rejects 121 with actionable guidance and unchanged bookings 38ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/App.test.tsx > 121-minute duration boundary > accepts 120 minutes, then rejects 121 with actionable guidance and unchanged bookings
+AssertionError: expected 'Bookings can be at most 2 hours long.' to be 'Bookings can be at most 120 minutes. …' // Object.is equality
+
+Expected: "Bookings can be at most 120 minutes. Choose a shorter time slot."
+Received: "Bookings can be at most 2 hours long."
+
+ ❯ src/App.test.tsx:99:8
+     97|     expect(status()?.querySelector('p')?.textContent).toBe('Unavailabl…
+     98|     expect(status()?.querySelectorAll('p')[1]?.textContent)
+     99|       .toBe('Bookings can be at most 120 minutes. Choose a shorter tim…
+       |        ^
+    100|     expect(host.querySelector('ul')!.textContent).toBe(bookingsBefore);
+    101|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 11 skipped (12)
+   Start at  22:50:06
+   Duration  396ms (environment 68%, import 13%, tests 11%, transform 6%, worker 1%)
+

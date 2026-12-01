@@ -1,0 +1,92 @@
+
+> vite-react-typescript-starter@0.0.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.0.5 project
+
+ ✓ server/route.test.ts > explanation HTTP contract > explains available using the checker reason 3ms
+ ✓ server/route.test.ts > explanation HTTP contract > explains overlap using the checker reason 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > explains room_blocked using the checker reason 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > explains invalid_range using the checker reason 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > explains in_past using the checker reason 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > explains too_long using the checker reason 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for empty body 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for malformed JSON 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for missing room 1ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for unrecognized room 1ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for malformed time 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for invalid calendar day 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for overlong time 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for inconsistent status and reason 1ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 400 for extra field 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > rejects an oversized body 1ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 503 in timeout mode 352ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 503 in error mode 1ms
+ ✓ server/route.test.ts > explanation HTTP contract > returns 503 in unconfigured mode 0ms
+ ✓ server/route.test.ts > explanation HTTP contract > respects the supplied checker verdict when wall-clock strings compare differently 1ms
+ ✓ server/route.test.ts > model boundary > rejects unapproved wording The room is free for your selected time. 1ms
+ ✓ server/route.test.ts > model boundary > rejects unapproved wording A tutor reserved the room. 0ms
+ ✓ server/route.test.ts > model boundary > rejects unapproved wording <b>Invalid format</b> 0ms
+ ✓ server/route.test.ts > model boundary > rejects unapproved wording AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA. 0ms
+ ✓ server/route.test.ts > model boundary > cancels the adapter on deadline 21ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects start=NaN 1ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects start=Infinity 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects start=-Infinity 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects end=NaN 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects end=Infinity 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects end=-Infinity 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects now=NaN 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects now=Infinity 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > rejects now=-Infinity 0ms
+ ✓ src/lib/practice10.test.ts > R1: non-finite request and clock values fail closed > still accepts a finite request at exactly now 0ms
+ ✓ src/lib/availability.test.ts > availability > rejects start >= end 1ms
+ ✓ src/lib/availability.test.ts > availability > rejects requests in the past 0ms
+ ✓ src/lib/availability.test.ts > availability > rejects bookings longer than 120 minutes 0ms
+ ✓ src/lib/availability.test.ts > availability > allows a booking of exactly 120 minutes 0ms
+ ✓ src/lib/availability.test.ts > availability > rejects a blocked room 0ms
+ ✓ src/lib/availability.test.ts > availability > rejects overlapping bookings 0ms
+ ✓ src/lib/availability.test.ts > availability > allows bookings that touch only at endpoints 0ms
+ ✓ src/lib/availability.test.ts > availability > allows a booking with no conflicts 0ms
+ ✓ src/lib/availability.test.ts > availability > checking availability must not modify booking data 1ms
+ ✓ src/lib/availability.test.ts > availability > MAX_DURATION_MS is 120 minutes 0ms
+ ✓ src/lib/availability.test.ts > regression: endpoint boundaries and booking data preservation > accepts a request ending at the start of an existing booking 0ms
+ ✓ src/lib/availability.test.ts > regression: endpoint boundaries and booking data preservation > accepts a request starting at the end of an existing booking 0ms
+ ✓ src/lib/availability.test.ts > regression: endpoint boundaries and booking data preservation > preserves unsorted booking data and object identities for an available request 1ms
+ ✓ src/lib/availability.test.ts > regression: endpoint boundaries and booking data preservation > preserves unsorted booking data when an overlapping request is rejected 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC1: rejects an equal interval with the exact reason 1ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC1: rejects a reversed interval with the exact reason 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC1: rejects a request starting before now even when its end is future 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC1/AC4: allows exactly now touching the previous booking end 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC2: rejects exactly 121 minutes 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC2/AC4: allows exactly 120 minutes ending at the next booking start 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC3: rejects a blocked room for a valid non-conflicting interval 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC4: rejects a one-minute overlap 0ms
+ ✓ src/lib/practice09.test.ts > Practice 09 acceptance boundaries using actual demo fixtures > AC5: accepts deeply frozen unsorted data without altering it 1ms
+ ✓ src/lib/practice09.test.ts > presentation boundary > retains all five clear feedback messages 0ms
+ ✓ src/lib/practice09.test.ts > presentation boundary > keeps local datetime input values stable including zero padding 0ms
+ ✓ src/lib/practice09.test.ts > presentation boundary > retains the existing locale display behavior 16ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > shows mock output separately and sends only the five agreed fields 37ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > keeps the checker status and falls back on a contradictory response 12ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > falls back on an HTTP error while retaining the confirmed decision 5ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > falls back and enables retry when HTTP never responds 7ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > applies the same deadline to a stalled response body 8ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > clears and cancels the pending explanation when a date changes 7ms
+ ✓ src/AvailabilityExplanation.test.tsx > optional explanation panel > does not offer an explanation for missing time fields 5ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > provides native form semantics and handles a submit without navigating 30ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > retains click submission and polite live feedback 7ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > shows exact feedback for 2026-10-27T10:30 to 2026-10-27T10:30 9ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > shows exact feedback for 2026-10-27T09:30 to 2026-10-27T10:30 7ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > shows exact feedback for 2026-10-27T12:00 to 2026-10-27T14:01 6ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > shows exact feedback for 2026-10-27T11:00 to 2026-10-27T11:15 6ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > shows exact feedback for  to 2026-10-27T11:00 8ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > clears stale success when date field 0 changes 5ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > clears stale success when date field 1 changes 6ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > clears stale success when the block flag changes and explains the rejection 8ms
+ ✓ src/App.test.tsx > R2 / AC6: form submission and feedback > preserves the displayed booking list across repeated checks 5ms
+
+ Test Files  6 passed (6)
+      Tests  79 passed (79)
+   Start at  22:49:43
+   Duration  833ms (environment 70%, tests 18%, transform 6%, import 5%, worker 1%)
+
