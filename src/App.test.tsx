@@ -50,7 +50,7 @@ describe('R2 / AC6: form submission and feedback', () => {
   it.each([
     ['2026-10-27T10:30', '2026-10-27T10:30', 'End time must be after the start time.'],
     ['2026-10-27T09:30', '2026-10-27T10:30', 'That time is already in the past.'],
-    ['2026-10-27T12:00', '2026-10-27T14:01', 'Bookings can be at most 2 hours long.'],
+    ['2026-10-27T12:00', '2026-10-27T14:01', 'Bookings can be at most 120 minutes. Choose a shorter time slot.'],
     ['2026-10-27T11:00', '2026-10-27T11:15', 'That time overlaps an existing booking.'],
     ['', '2026-10-27T11:00', 'End time must be after the start time.'],
   ])('shows exact feedback for %s to %s', (start, end, reason) => {
